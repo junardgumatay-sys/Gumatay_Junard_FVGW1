@@ -4,7 +4,7 @@
 **Course:** IT 110 – Final Project  
 **Section:** FVGW1
 **GitHub Repository:** [https://github.com/junardgumatay-sys/Gumatay_Junard_FVGW1](https://github.com/junardgumatay-sys/Gumatay_Junard_FVGW1)  
-**Live Website:** [https://yourusername.github.io/lastname-firstname-portfolio/](https://yourusername.github.io/lastname-firstname-portfolio/)  
+**Live Website:** [https://junardgumatay-sys.github.io/Gumatay_Junard_FVGW1/](https://junardgumatay-sys.github.io/Gumatay_Junard_FVGW1/)  
 
 ---
 
