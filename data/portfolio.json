@@ -43,21 +43,21 @@
         {
         "title": "Vet-Clinic-Management-System",
         "description": "A Backend Design for our Veterenary Clinic Management Sytem where the main goal is to improve data handling and performance.",
-        "image": "images/project1.jpg",
+        "image": "Images/project1.jpg",
         "technologies": ["NestJs", "TypeORM", "JavaScript"],
         "link": "https://github.com/junardgumatay-sys/Vet-Clinic-Management-System"
         },
         {
         "title": "drowsiness_detection_system ",
         "description": "Description of your second project.",
-        "image": "images/project2.jpg",
+        "image": "Images/project2.jpg",
         "technologies": ["HTML5", "CSS3", "PyTorch"],
         "link": "https://github.com/junardgumatay-sys/drowsiness_detection_system"
         },
         {
         "title": "VideoEditor_Portfolio_JRG",
         "description": "My personal portfolio for video editing.",
-        "image": "images/project3.jpg",
+        "image": "Images/project3.jpg",
         "technologies": ["JavaScript", "HTML5", "CSS3"],
         "link": "https://github.com/junardgumatay-sys/VideoEditor_Portfolio_JRG"
         }
