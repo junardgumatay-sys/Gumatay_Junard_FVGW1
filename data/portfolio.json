@@ -1,0 +1,73 @@
+{
+    "personalInfo":{
+        "fullName": "Junard Rodinas Gumatay",
+        "role": "IT Student & Aspiring Web Developer",
+        "tagline": "Building seamless, data-driven web experience.",
+        "profileImage": "Images/profile.jpg",
+        "ctaText": "View My Work",
+        "ctaLink": "#projects",
+        "about": {
+            "introduction": "Hi I'm Junard, your friendly web developer from Philippines.",
+            "background": "Currently studying BS in Information Technology in Caraga State University.",
+            "interests": "I enjoy in creating and learning about new web ideas.",
+            "goals": "To Improve my skills in the field of we dveloping."
+        },
+        "email": "junardgumatay@carsu.edu.ph",
+        "copyrightYeae": "2026"
+    },
+    "socialLinks": [
+        {
+            "platform": "Github",
+            "url": "https://github.com/junardgumatay-sys"
+        },
+        {
+            "platform": "LinkedIn",
+            "url": "https://www.linkedin.com/in/junard-gumatay-65a786394/"
+        }
+    ],
+    "skills": [
+        {
+            "category": "Frontend Development",
+            "items": ["HTML5", "CSS3", "JavaScript (ES6)"]
+        },
+        {
+            "category": "Tools & Version Control",
+            "items": ["Git", "Github", "VS Code"]
+        },
+        {
+            "category": "Database & Backend Basics",
+            "items": ["JSON", "SQL", "REST APIs"]
+        }
+    ],
+    "projects": [
+        {
+        "title": "Vet-Clinic-Management-System",
+        "description": "A Backend Design for our Veterenary Clinic Management Sytem where the main goal is to improve data handling and performance.",
+        "image": "images/project1.jpg",
+        "technologies": ["NestJs", "TypeORM", "JavaScript"],
+        "link": "https://github.com/junardgumatay-sys/Vet-Clinic-Management-System"
+        },
+        {
+        "title": "drowsiness_detection_system ",
+        "description": "Description of your second project.",
+        "image": "images/project2.jpg",
+        "technologies": ["HTML5", "CSS3", "PyTorch"],
+        "link": "https://github.com/junardgumatay-sys/drowsiness_detection_system"
+        },
+        {
+        "title": "VideoEditor_Portfolio_JRG",
+        "description": "My personal portfolio for video editing.",
+        "image": "images/project3.jpg",
+        "technologies": ["JavaScript", "HTML5", "CSS3"],
+        "link": "https://github.com/junardgumatay-sys/VideoEditor_Portfolio_JRG"
+        }
+    ],
+    "education": [
+        {
+        "institution": "Caraga State University",
+        "program": "Bachelor of Science in Information Technology",
+        "dates": "2024 - Present",
+        "description": "Still learning on my journey to become an experienced Web Developer."
+        }
+    ]
+}
